@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ titulo }}</title>
+</head>
+<body>
+    <h1>Calculadora de IMC</h1>
+    
+    <form method="POST" action="{{ url_for('index') }}">
+        <label for="peso">Peso (kg):</label>
+        <input type="number" step="0.01" name="peso" id="peso" required><br><br>
+        
+        <label for="altura">Altura (m):</label>
+        <input type="number" step="0.01" name="altura" id="altura" required><br><br>
+        
+        <button type="submit">Calcular</button>
+    </form>
+    
+    <p>O Índice de Massa Corporal (IMC) é calculado pela fórmula: peso / (altura²).</p>
+</body>
+</html>

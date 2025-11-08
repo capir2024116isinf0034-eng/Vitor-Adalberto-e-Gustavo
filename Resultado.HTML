@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ titulo }}</title>
+</head>
+<body>
+    <h1>Resultado do seu IMC</h1>
+    
+    {% if imc and classificacao %}
+        <p>Seu IMC é: *{{ imc }}*</p>
+        <p>Classificação: *{{ classificacao }}*</p>
+    {% else %}
+        <p>Ocorreu um erro. Certifique-se de que o peso e a altura são valores positivos.</p>
+    {% endif %}
+    
+    <p><a href="{{ url_for('index') }}">Calcular Novo IMC</a></p>
+</body>
+</html>
